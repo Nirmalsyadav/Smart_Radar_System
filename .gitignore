@@ -1,0 +1,25 @@
+# This directory also holds local workspaces. Track only Smart Radar here.
+/*
+!/.gitignore
+!/README.md
+!/Smart_Radar.code-workspace
+!/Smart_Radar_System/
+!/Smart_Radar_ESP32/
+!/Smart_Dashboard/
+
+# Local settings, virtual environments and generated output
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.DS_Store
+Thumbs.db

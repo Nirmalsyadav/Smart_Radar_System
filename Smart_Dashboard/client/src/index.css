@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2") format("woff2");
+}
+
+body {
+  margin: 0;
+  font: 14px/1.4 Inter, system-ui, sans-serif;
+  background: #080e18;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, select { cursor: pointer; }
+button:disabled { cursor: default; opacity: .55; }
+button, select { transition: background-color .18s, color .18s, border-color .18s, box-shadow .18s; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+button svg { flex: none; }
+::selection { background: #4ad8f5; color: #061524; }

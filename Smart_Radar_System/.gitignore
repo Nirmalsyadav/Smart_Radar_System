@@ -1,0 +1,18 @@
+build
+mx.scratch
+!.settings
+
+# Keep the LVGL source, CMake files and license used by this firmware.
+/middleware/lvgl/*
+!/middleware/lvgl/src/
+/middleware/lvgl/src/libs/freetype/arial.ttf
+!/middleware/lvgl/env_support/
+/middleware/lvgl/env_support/*
+!/middleware/lvgl/env_support/cmake/
+!/middleware/lvgl/CMakeLists.txt
+!/middleware/lvgl/LICENCE.txt
+!/middleware/lvgl/lvgl.h
+!/middleware/lvgl/lv_version.h
+!/middleware/lvgl/lv_version.h.in
+!/middleware/lvgl/lv_conf_template.h
+!/middleware/lvgl/lvgl.pc.in

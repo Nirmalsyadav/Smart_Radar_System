@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"path": "Smart_Radar_System"
+		},
+		{
+			"path": "Smart_Radar_ESP32"
+		},
+		{
+			"path": "Smart_Dashboard"
+		}
+	],
+	"settings": {
+		"stm32cube-ide-clangd.path": "cube",
+		"stm32cube-ide-clangd.arguments": [
+			"starm-clangd",
+			"--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gcc*",
+			"--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-g++*"
+		]
+	}
+}
